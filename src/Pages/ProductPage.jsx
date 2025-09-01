@@ -76,7 +76,7 @@ const ProductPage = () => {
     setIsPopupOpen(!isPopupOpen);
   };
 
-  // Carousel images - replace with your actual images
+
   const carouselImages = [
     {
       id: 1,
@@ -175,7 +175,7 @@ const ProductPage = () => {
 
             {/* Thumbnail Grid */}
             <div className="space-y-4 hidden sm:block">
-              {/* Row 1: 2 images */}
+              
               <div className="grid grid-cols-2 gap-4">
                 {carouselImages.slice(0, 2).map((image, index) => (
                   <div
@@ -195,7 +195,7 @@ const ProductPage = () => {
                 ))}
               </div>
 
-              {/* Row 2: 1 image (full width) */}
+             
               <div className="w-full">
                 <div
                   className={` rounded-xl overflow-hidden cursor-pointer border-2 ${
@@ -212,7 +212,7 @@ const ProductPage = () => {
                 </div>
               </div>
 
-              {/* Row 3: 2 images */}
+              
               <div className="grid grid-cols-2 gap-4">
                 {carouselImages.slice(3, 5).map((image, index) => (
                   <div
@@ -232,7 +232,7 @@ const ProductPage = () => {
                 ))}
               </div>
 
-              {/* Row 4: 2 images */}
+              
               <div className="grid grid-cols-2 gap-4">
                 <div
                   className={` rounded-xl overflow-hidden cursor-pointer border-2 ${
@@ -651,7 +651,7 @@ const ProductPage = () => {
                   <span className="text-green-600 ml-2">Save 10%</span>
                 </div>
 
-                {/* Button */}
+               
                 <button className="bg-gray-800 text-white px-2 py-2 h-10 rounded-md font-medium hover:bg-gray-900">
                   ADD BUNDLE TO CART
                 </button>
@@ -740,7 +740,7 @@ const ProductPage = () => {
 
                   {/* Gradient Bar */}
                   <div className="relative w-full h-1 rounded-full bg-gradient-to-r from-orange-400 via-purple-500 to-blue-600">
-                    {/* Draggable Knob */}
+                    
                     <div className="absolute left-1/2 -top-2 w-4 h-4 bg-gray-800 rounded-full cursor-pointer"></div>
                   </div>
                 </div>
